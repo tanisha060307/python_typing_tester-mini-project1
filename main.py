@@ -1,5 +1,6 @@
 import os
 import time
+import random
 os.system("")
 RED = "\033[91m"
 GREEN = "\033[92m"
@@ -7,7 +8,16 @@ CYAN = "\033[96m"
 YELLOW = "\033[93m"
 RESET = "\033[0m"
 BOLD = "\033[1m"
-
+paragraphs =["Modern computers have transformed human civilization from massive room-sized machines into sleek portable devices. At the core of every system lies a seamless partnership between physical hardware and sophisticated software that translates human instructions into binary code. Consequently, computing technology has become an indispensable pillar of contemporary education, commerce, and daily communication.",
+"Computer architecture relies heavily on the Von Neumann model to store both data and instructions in fast memory. Inside the central processing unit, the control unit fetches and decodes each instruction while the arithmetic logic unit executes calculations. This rapid fetch-decode-execute cycle repeats millions of times per millisecond to deliver smooth system responsiveness.",
+"Operating systems like Windows, macOS, and Linux act as the essential bridge between physical hardware and user-facing applications. They manage vital system resources by allocating processor time, organizing file systems, and enforcing strict security permissions. Through specialized device drivers, the operating system ensures that keyboards, monitors, and network adapters work together harmoniously.",
+"Computer networking and the global internet have dramatically expanded the capabilities of standalone machines by connecting billions of devices. Standardized protocols like TCP/IP break digital data into tiny packets, route them across cables and wireless signals, and reassemble them at their destination. This interconnected infrastructure powers everything from video conferencing and cloud storage to global financial markets.",
+"Cybersecurity has become a critical priority as individuals and organizations store sensitive personal and financial records online. Security specialists use encryption algorithms, firewalls, and multi-factor authentication to block phishing attempts and ransomware attacks. Ethical hackers also test software vulnerabilities continuously to patch weaknesses before malicious actors can exploit them.",
+"Artificial intelligence and machine learning represent the cutting edge of modern computer science by learning patterns directly from massive datasets. Powered by specialized parallel processors, neural networks can recognize human speech, translate languages in real time, and generate software code. As these models continue to evolve, they automate repetitive workflows across nearly every major industry.",
+"Software engineering encompasses the structured methods and collaborative workflows used to design, build, and maintain reliable applications. Developers write readable source code in languages like Python and Java, which compilers or interpreters translate into machine-executable instructions. To manage large projects safely, teams rely on version control systems like Git and automated testing pipelines.",
+"Data storage technologies have shifted dramatically from spinning magnetic hard drives to ultra-fast solid-state drives based on NAND flash memory. Because solid-state drives have no moving mechanical parts, they offer superior durability, higher speeds, and lower power consumption. At the enterprise level, cloud data centers replicate petabytes of information globally to guarantee instant availability.",
+"Graphics processing units were originally created to render three-dimensional visuals in video games but have evolved into versatile parallel computing engines. Unlike a standard processor with a few powerful cores, a graphics card contains thousands of smaller cores capable of simultaneous calculations. As a result, GPUs are vital for virtual reality, climate modeling, and training deep learning models.",
+"The future of computing is rapidly advancing toward revolutionary technologies like quantum computing and edge computing beyond traditional silicon chips. Quantum computers use qubits to solve complex cryptography problems exponentially faster, while edge computing processes data directly on smart sensors to reduce latency. Together, these innovations are paving the way for autonomous vehicles, smart cities, and responsive industrial automation."]
 print(f"{CYAN}{BOLD} Welcome to the {YELLOW} TYPING TESTER... {RESET}")
 print(f"{GREEN}{BOLD} This is simply a typing testing project. This can calculate your typing speed.{RESET}")
 print(f"{YELLOW}{BOLD}1. Start Typing Test{RESET}")
@@ -15,7 +25,7 @@ print(f"{YELLOW}{BOLD}2. Exit{RESET}")
 choice = input("Enter your choice (1 or 2): ")
 if choice == "1":
     print(f"{GREEN}{BOLD}Starting the typing test{RESET}")
-    original = "Python is an interesting programming language."
+    original = random.choice(paragraphs)
     print(original)
     start_time = time.time()
     typed_text=input("Type the above sentence: ")
