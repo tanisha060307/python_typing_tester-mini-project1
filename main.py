@@ -23,6 +23,9 @@ print(f"{GREEN}{BOLD} This is simply a typing testing project. This can calculat
 print(f"{YELLOW}{BOLD}1. Start Typing Test{RESET}")
 print(f"{YELLOW}{BOLD}2. Exit{RESET}")
 choice = input("Enter your choice (1 or 2): ")
+while choice not in ["1", "2"]:
+    print(f"{RED}{BOLD}Invalid choice. Please enter 1 or 2.{RESET}")
+    choice = input("Enter your choice (1 or 2): ")
 if choice == "1":
     print(f"{GREEN}{BOLD}Starting the typing test{RESET}")
     original = random.choice(paragraphs)
@@ -36,6 +39,8 @@ if choice == "1":
     words_typed= len(typed_text.split())
     if time_taken>0:
         typing_speed = words_typed/time_taken * 60
+    else:
+        typing_speed = 0
     correct_chars =0
     for original_char, typed_char in zip(original, typed_text):
         if original_char == typed_char:
