@@ -24,7 +24,8 @@ if choice == "1":
     print(f"{GREEN}{BOLD} TEST RESULTS: {RESET}")
     time_taken = end_time - start_time
     words_typed= len(typed_text.split())
-    typing_speed = words_typed/time_taken * 60
+    if time_taken>0:
+        typing_speed = words_typed/time_taken * 60
     correct_chars =0
     for original_char, typed_char in zip(original, typed_text):
         if original_char == typed_char:
